@@ -1,0 +1,35 @@
+name: wally
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 '
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  supabase_flutter: ^ 2.9.1
+  app_links: ^6.0.0
+  intl: ^0.20.2
+  flutter_dotenv: ^5.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4  # <-- Ajouté ici dans dev_dependencies
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/wallet_1.jpeg
+    - .env
+
+# Configuration des icônes (au même niveau que 'flutter' et 'dependencies')
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/wallet_1.jpeg"  # Assurez-vous que ce fichier existe
